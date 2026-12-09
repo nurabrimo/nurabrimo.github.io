@@ -204,3 +204,40 @@ h2.group { font-size: 1.25rem; margin-top: 2.5rem; }
 .site-footer .social svg { width: 19px; height: 19px; }
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* NeurIPS 2026 poster timeline */
+.conf { margin-top: 3rem; scroll-margin-top: 80px; }
+.conf-title { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: clamp(2rem, 5vw, 3rem); border: 0; padding: 0; margin: 0 0 .2rem;
+  background: linear-gradient(90deg, var(--accent), #6b4fd8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.conf-sub { color: var(--muted); margin: 0 0 1rem; }
+.conf-board { --cols: 3; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); padding: 1rem; }
+.conf-posters, .conf-axis, .conf-events { display: grid; grid-template-columns: repeat(var(--cols), 1fr); gap: 1rem; }
+.conf-posters { align-items: end; padding: .5rem .5rem 0; }
+.conf-posters a { display: block; justify-self: center; width: 72%; }
+.conf-posters img { width: 100%; border-radius: 6px; border: 1px solid var(--line); box-shadow: var(--shadow); transition: transform .15s; }
+.conf-posters a:hover img { transform: translateY(-3px) scale(1.02); }
+.conf-axis { position: relative; margin: .9rem 0; }
+.conf-axis::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: var(--accent); }
+.conf-axis::after { content: ""; position: absolute; right: -2px; top: calc(50% - 5px); border: 6px solid transparent; border-left: 9px solid var(--accent); border-right: 0; }
+.conf-day { position: relative; justify-self: center; background: #6b4fd8; color: #fff; font-weight: 600; font-size: .88rem; padding: .3rem .8rem; border-radius: 4px; }
+.conf-event { background: #f1eefc; border: 1px solid #d9d1f7; border-radius: 8px; padding: .85rem .95rem; display: flex; flex-direction: column; }
+.conf-when { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; color: var(--text); display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.conf-badge { margin-left: auto; font-family: var(--sans); font-size: .72rem; font-weight: 600; background: #6b4fd8; color: #fff; padding: .1rem .45rem; border-radius: 4px; }
+.conf-event h3 { font-size: 1.02rem; margin: .45rem 0 .35rem; }
+.conf-event p { color: var(--muted); font-size: .9rem; margin: 0 0 .5rem; }
+.conf-where { font-style: italic; color: var(--muted); font-size: .84rem; margin-top: auto; }
+.conf-event .badges { margin-top: .55rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.conf-day-m { display: none; }
+.conf-note { color: var(--muted); font-size: .85rem; font-style: italic; text-align: right; margin: .5rem 0 0; }
+:root[data-theme="dark"] .conf-event { background: #1d1a2e; border-color: #34305a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .conf-event { background: #1d1a2e; border-color: #34305a; } }
+:root[data-theme="dark"] .conf-title { background-image: linear-gradient(90deg, #8fb4ff, #b9a6ff); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .conf-title { background-image: linear-gradient(90deg, #8fb4ff, #b9a6ff); } }
+@media (max-width: 720px) {
+  .conf-board { --cols: 1; }
+  .conf-posters { grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+  .conf-posters a { width: 100%; }
+  .conf-axis { display: none; }
+  .conf-events { margin-top: 1rem; }
+  .conf-day-m { display: inline; }
+}
