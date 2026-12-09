@@ -155,6 +155,8 @@ def build():
             icon_link(SOCIAL[2][0], "LinkedIn", "linkedin"),
             icon_link(SOCIAL[3][0], "GitHub", "github"),
         ]))
+        if "{{NEURIPS2026}}" in body:
+            body = body.replace("{{NEURIPS2026}}", (ROOT / "src" / "partials" / "neurips2026.html").read_text(encoding="utf-8").rstrip())
         if "{{RECENT_NEWS}}" in body:
             news = (ROOT / "src" / "news.html").read_text(encoding="utf-8")
             items = re.findall(r"  <li><time>.*?</li>\n", news)
