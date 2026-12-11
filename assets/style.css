@@ -242,3 +242,5 @@ h2.group { font-size: 1.25rem; margin-top: 2.5rem; }
   .conf-day-m { display: inline; }
 }
 .conf-event .pill-link { font-size: .78rem; }
+.conf-title { display: flex; align-items: center; gap: .55rem; }
+.conf-mark { height: 2.5rem; width: auto; flex: none; }
