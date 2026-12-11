@@ -207,7 +207,7 @@ h2.group { font-size: 1.25rem; margin-top: 2.5rem; }
 
 /* NeurIPS 2026 poster timeline */
 .conf { margin: 0 0 1.25rem; scroll-margin-top: 80px; }
-.conf-title { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 1.6rem; border: 0; padding: 0; margin: 0 0 .15rem;
+.conf-title { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 1.6rem; border: 0; padding: 0; margin: 0 0 .6rem;
   background: linear-gradient(90deg, var(--accent), #6b4fd8); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .conf-sub { color: var(--muted); font-size: .93rem; margin: 0 0 .6rem; }
 .conf-board { --cols: 3; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); box-shadow: var(--shadow); padding: .75rem; }
